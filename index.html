@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAT118 Cheat Sheet – See This, Pick That</title>
+<style>
+  :root{--bg:#0e0f12;--card:#17191f;--line:#262a33;--txt:#eceef2;--mut:#8b91a0;--acc:#c8f560;--warn:#ffb454}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  .wrap{max-width:720px;margin:0 auto;padding:20px 16px 80px}
+  h1{font-size:24px;margin:4px 0 4px}
+  .sub{color:var(--mut);margin:0 0 16px}
+  .search{position:sticky;top:0;background:var(--bg);padding:10px 0 12px;z-index:5}
+  input{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--txt);font-size:17px;outline:none}
+  input:focus{border-color:var(--acc)}
+  .rule{background:#1d2410;border:1px solid #3c4d1a;border-radius:12px;padding:12px 14px;margin:6px 0 18px}
+  .rule b{color:var(--acc)}
+  h2{font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin:26px 0 8px}
+  .row{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 13px;margin:6px 0}
+  .see{flex:1;color:var(--txt)}
+  .arrow{color:var(--mut)}
+  .pick{flex:1;font-weight:700;color:var(--acc);text-align:right}
+  .row.trap{border-color:#5a4220}
+  .row.trap .see::before{content:"⚠️ ";}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0}
+  .box .t{font-weight:700;margin-bottom:4px}
+  .box ol{margin:4px 0 0;padding-left:22px}
+  .trick{color:var(--warn);font-size:14px;margin-top:6px}
+  .match{font-family:ui-monospace,monospace;color:var(--acc);font-weight:700}
+  .empty{color:var(--mut);text-align:center;padding:30px 0;display:none}
+  .hidden{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>MAT118 – See this → Pick that</h1>
+  <p class="sub">Pages 1–30 · Topics 1–8</p>
+
+  <div class="search"><input id="q" placeholder="Type a word from the question… (e.g. hook, between, ERIC)" autocomplete="off"></div>
+
+  <div class="rule"><b>Golden rule:</b> the answer usually repeats a word from the question. Question says "locate" → pick "Locating". Question says "audience/who benefits" → pick "Audience".</div>
+
+  <div id="list">
+
+  <h2>1 · Research process</h2>
+  <div class="row"><span class="see">Purpose of research</span><span class="arrow">→</span><span class="pick">Gather & analyze data</span></div>
+  <div class="row"><span class="see">How many steps?</span><span class="arrow">→</span><span class="pick">6</span></div>
+  <div class="row"><span class="see">First step</span><span class="arrow">→</span><span class="pick">Identify the problem</span></div>
+  <div class="row"><span class="see">Next step after the problem</span><span class="arrow">→</span><span class="pick">Review literature</span></div>
+  <div class="row"><span class="see">Question → collect → answer</span><span class="arrow">→</span><span class="pick">Scientific research</span></div>
+  <div class="row"><span class="see">Teacher wants students to learn better</span><span class="arrow">→</span><span class="pick">Improve practice</span></div>
+  <div class="row"><span class="see">Books, journals, electronic resources</span><span class="arrow">→</span><span class="pick">Reviewing the literature</span></div>
+  <div class="row"><span class="see">Major intent + participants</span><span class="arrow">→</span><span class="pick">Purpose statement</span></div>
+  <div class="row"><span class="see">Select people, gather info</span><span class="arrow">→</span><span class="pick">Collecting data</span></div>
+  <div class="row"><span class="see">Tables, pictures of results</span><span class="arrow">→</span><span class="pick">Analyzing & interpreting</span></div>
+  <div class="row"><span class="see">Final draft, audience</span><span class="arrow">→</span><span class="pick">Reporting & evaluating</span></div>
+  <div class="row"><span class="see">Large number, math, statistics</span><span class="arrow">→</span><span class="pick">Quantitative</span></div>
+  <div class="row"><span class="see">Talking to few people, detailed</span><span class="arrow">→</span><span class="pick">Qualitative</span></div>
+  <div class="row trap"><span class="see">"More qualitative than quantitative"</span><span class="arrow">→</span><span class="pick">Explores meanings</span></div>
+  <div class="box"><div class="t">Matching (Quan vs Qual)</div><span class="match">1-B · 2-A · 3-B · 4-A</span><div class="trick">Numbers/surveys = Quantitative · Meaning/few people = Qualitative</div></div>
+
+  <h2>2 · Research problem</h2>
+  <div class="row"><span class="see">Issues / concerns that make study needed</span><span class="arrow">→</span><span class="pick">Research problem</span></div>
+  <div class="row"><span class="see">Access, time, tools</span><span class="arrow">→</span><span class="pick">CAN it be studied?</span></div>
+  <div class="row"><span class="see">Advance knowledge, give a voice</span><span class="arrow">→</span><span class="pick">SHOULD it be studied?</span></div>
+  <div class="row"><span class="see">What's missing in past studies</span><span class="arrow">→</span><span class="pick">Deficiencies in evidence</span></div>
+  <div class="row"><span class="see">Who benefits (teachers, policy makers)</span><span class="arrow">→</span><span class="pick">Audience</span></div>
+  <div class="row"><span class="see">Good research problem is…</span><span class="arrow">→</span><span class="pick">Focused & researchable</span></div>
+  <div class="row"><span class="see">First step in identifying problem</span><span class="arrow">→</span><span class="pick">Identify the issue</span></div>
+  <div class="row trap"><span class="see">"LESS relevant" to the problem</span><span class="arrow">→</span><span class="pick">Data collection methods</span></div>
+  <div class="row"><span class="see">Which section has the problem?</span><span class="arrow">→</span><span class="pick">Introduction</span></div>
+  <div class="row"><span class="see">Strategy for writing statement of problem</span><span class="arrow">→</span><span class="pick">Background & significance</span></div>
+  <div class="row"><span class="see">"Lack of students" (distance learning)</span><span class="arrow">→</span><span class="pick">Research problem</span></div>
+  <div class="row"><span class="see">Stats / provocative question at start</span><span class="arrow">→</span><span class="pick">Narrative hook</span></div>
+  <div class="row"><span class="see">5 elements in order, clear flow</span><span class="arrow">→</span><span class="pick">One paragraph each</span></div>
+
+  <h2>3 · Literature review</h2>
+  <div class="row"><span class="see">Define literature review</span><span class="arrow">→</span><span class="pick">Written summary of scholarly sources</span></div>
+  <div class="row"><span class="see">Purpose of lit review</span><span class="arrow">→</span><span class="pick">Summarize past & current research</span></div>
+  <div class="row"><span class="see">Main source</span><span class="arrow">→</span><span class="pick">Academic journals</span></div>
+  <div class="row"><span class="see">Document at beginning (quan & qual)</span><span class="arrow">→</span><span class="pick">Importance of the problem</span></div>
+  <div class="row"><span class="see">Original scientist, own study</span><span class="arrow">→</span><span class="pick">Primary source</span></div>
+  <div class="row"><span class="see">Book summarizing others' ideas</span><span class="arrow">→</span><span class="pick">Secondary source</span></div>
+  <div class="row"><span class="see">Concepts, not by date</span><span class="arrow">→</span><span class="pick">Thematic review</span></div>
+  <div class="row"><span class="see">ERIC / Google Scholar</span><span class="arrow">→</span><span class="pick">Locating</span></div>
+  <div class="row"><span class="see">10+ years later / bottom of pyramid</span><span class="arrow">→</span><span class="pick">Summaries</span></div>
+  <div class="row"><span class="see">Very new, presented at a meeting</span><span class="arrow">→</span><span class="pick">Early-stage material</span></div>
+  <div class="row"><span class="see">Library doesn't have it, can't download</span><span class="arrow">→</span><span class="pick">Accessibility</span></div>
+  <div class="row"><span class="see">Notes & short summaries of each study</span><span class="arrow">→</span><span class="pick">Abstracting</span></div>
+  <div class="row"><span class="see">Map, "families" of papers</span><span class="arrow">→</span><span class="pick">Synthesizing</span></div>
+  <div class="row"><span class="see">End of review, why new study is needed</span><span class="arrow">→</span><span class="pick">Rationale for the study</span></div>
+  <div class="row"><span class="see">Just finished locating, next step?</span><span class="arrow">→</span><span class="pick">Evaluate</span></div>
+  <div class="box"><div class="t">Matching – steps of lit review</div><span class="match">1-B · 2-D · 3-A · 4-C</span><div class="trick">Key terms → Locate → Evaluate → Organize</div></div>
+  <div class="box"><div class="t">Matching – Quan vs Qual lit review</div><span class="match">1-A · 2-B · 3-A · 4-B</span><div class="trick">"Minor role" / "compare at the end" = Qualitative</div></div>
+
+  <h2>4 · Variables, hypotheses, questions</h2>
+  <div class="row"><span class="see">Question vs hypothesis difference</span><span class="arrow">→</span><span class="pick">Hypotheses testable, questions broader</span></div>
+  <div class="row"><span class="see">Purpose statement =</span><span class="arrow">→</span><span class="pick">Overall direction</span></div>
+  <div class="row"><span class="see">Hypothesis =</span><span class="arrow">→</span><span class="pick">Prediction between variables</span></div>
+  <div class="row"><span class="see">Variable =</span><span class="arrow">→</span><span class="pick">Measurable feature that changes</span></div>
+  <div class="row"><span class="see">Outcome</span><span class="arrow">→</span><span class="pick">Dependent</span></div>
+  <div class="row"><span class="see">"Types of exercise" / placed first</span><span class="arrow">→</span><span class="pick">Independent</span></div>
+  <div class="row"><span class="see">Stands BETWEEN</span><span class="arrow">→</span><span class="pick">Mediating</span></div>
+  <div class="row"><span class="see">Influences but CAN'T be measured</span><span class="arrow">→</span><span class="pick">Confounding</span></div>
+  <div class="row"><span class="see">Gender / groups</span><span class="arrow">→</span><span class="pick">Categorical</span></div>
+  <div class="row"><span class="see">Blood pressure</span><span class="arrow">→</span><span class="pick">Continuous</span></div>
+  <div class="row"><span class="see">Where the study is done</span><span class="arrow">→</span><span class="pick">Research site</span></div>
+  <div class="row"><span class="see">Group being studied</span><span class="arrow">→</span><span class="pick">Participants</span></div>
+  <div class="row"><span class="see">Elements of quantitative purpose</span><span class="arrow">→</span><span class="pick">Variables, participants, site</span></div>
+  <div class="row trap"><span class="see">Quantitative purpose word</span><span class="arrow">→</span><span class="pick">Describe (NOT explore)</span></div>
+  <div class="row"><span class="see">"How frequently…"</span><span class="arrow">→</span><span class="pick">Describes one variable</span></div>
+  <div class="row"><span class="see">"Male vs female differ"</span><span class="arrow">→</span><span class="pick">Compares two groups</span></div>
+  <div class="row"><span class="see">Predicts direction</span><span class="arrow">→</span><span class="pick">Directional</span></div>
+  <div class="row"><span class="see">"No difference"</span><span class="arrow">→</span><span class="pick">Null</span></div>
+  <div class="box"><div class="t">Matching – components</div><span class="match">1-B · 2-D · 3-A · 4-C</span><div class="trick">Purpose = direction · Question = answered · Hypothesis = prediction · Objective = goals</div></div>
+
+  <h2>5 · Qualitative purpose & questions</h2>
+  <div class="row"><span class="see">Deep feelings after surgery</span><span class="arrow">→</span><span class="pick">Understand a phenomenon</span></div>
+
+  <div class="row"><span class="see">"Learning to work together"</span><span class="arrow">→</span><span class="pick">Central phenomenon</span></div>
+  <div class="row"><span class="see">New info changes the study questions</span><span class="arrow">→</span><span class="pick">Emerging process</span></div>
+  <div class="row"><span class="see">Word to start a central question</span><span class="arrow">→</span><span class="pick">What (NOT why)</span></div>
+  <div class="row"><span class="see">Guideline for interview questions</span><span class="arrow">→</span><span class="pick">Neutral &amp; exploratory language</span></div>
+  <div class="row"><span class="see">"What specific tasks do they do daily?"</span><span class="arrow">→</span><span class="pick">Issue subquestion</span></div>
+  <div class="row"><span class="see">"Steps taken to analyze interview notes"</span><span class="arrow">→</span><span class="pick">Procedural subquestion</span></div>
+  <div class="row trap"><span class="see">"Address their anger" – what's wrong?</span><span class="arrow">→</span><span class="pick">Laden with assumptions</span></div>
+  <div class="row"><span class="see">Action word in qualitative purpose</span><span class="arrow">→</span><span class="pick">Understand</span></div>
+  <div class="row"><span class="see">"Process of negotiation"</span><span class="arrow">→</span><span class="pick">Central phenomenon</span></div>
+  <div class="row"><span class="see">Better than "What is going on here?"</span><span class="arrow">→</span><span class="pick">More focused</span></div>
+  <div class="row"><span class="see">"...for five students at Roosevelt High"</span><span class="arrow">→</span><span class="pick">Participants = five students</span></div>
+  <div class="row"><span class="see">"How many times did it happen?"</span><span class="arrow">→</span><span class="pick">Quantitative</span></div>
+  <div class="row"><span class="see">"What events occurred during revision?"</span><span class="arrow">→</span><span class="pick">Divide into data collection steps</span></div>
+
+  <h2>6 · Collecting quantitative data</h2>
+  <div class="row"><span class="see">First step of quantitative data collection</span><span class="arrow">→</span><span class="pick">Determine participants</span></div>
+  <div class="row"><span class="see">A research sample is…</span><span class="arrow">→</span><span class="pick">Subgroup used for generalization</span></div>
+  <div class="row"><span class="see">Sampling error</span><span class="arrow">→</span><span class="pick">Difference between sample &amp; population</span></div>
+  <div class="row"><span class="see">Nominal scale</span><span class="arrow">→</span><span class="pick">Categories, no order</span></div>
+  <div class="row"><span class="see">Standardization</span><span class="arrow">→</span><span class="pick">Consistent administration, less bias</span></div>
+  <div class="row"><span class="see">Ethical consideration</span><span class="arrow">→</span><span class="pick">Permission before participation</span></div>
+  <div class="row"><span class="see">Purpose of obtaining permissions</span><span class="arrow">→</span><span class="pick">Ethics &amp; participant rights</span></div>
+  <div class="row"><span class="see">Everyone has an equal chance</span><span class="arrow">→</span><span class="pick">Simple random</span></div>
+  <div class="row"><span class="see">Ratio scale</span><span class="arrow">→</span><span class="pick">True zero</span></div>
+  <div class="row trap"><span class="see">Problem with systematic sampling</span><span class="arrow">→</span><span class="pick">Adjacent names excluded</span></div>
+  <div class="row"><span class="see">Participants bring other participants</span><span class="arrow">→</span><span class="pick">Snowball</span></div>
+  <div class="row"><span class="see">Ability to achieve a test</span><span class="arrow">→</span><span class="pick">Performance measures</span></div>
+  <div class="row"><span class="see">Tool to measure / document data</span><span class="arrow">→</span><span class="pick">Instrument</span></div>
+
+  <h2>7 · Analyzing & interpreting</h2>
+  <div class="row"><span class="see">First step of data analysis</span><span class="arrow">→</span><span class="pick">Prepare the data</span></div>
+  <div class="row"><span class="see">Purpose of a codebook</span><span class="arrow">→</span><span class="pick">Numeric codes to responses</span></div>
+  <div class="row"><span class="see">"Female" / "Male" scale</span><span class="arrow">→</span><span class="pick">Categorical</span></div>
+  <div class="row"><span class="see">Step in preparing data</span><span class="arrow">→</span><span class="pick">Assign numeric codes</span></div>
+  <div class="row"><span class="see">Component of interpreting results</span><span class="arrow">→</span><span class="pick">Conclusions from analysis</span></div>
+  <div class="row trap"><span class="see">"Strongly disagree" = 1</span><span class="arrow">→</span><span class="pick">Ordinal</span></div>
+  <div class="row"><span class="see">Scoring data</span><span class="arrow">→</span><span class="pick">Numbers to responses</span></div>
+  <div class="row"><span class="see">Choosing software</span><span class="arrow">→</span><span class="pick">Ease of use &amp; features</span></div>
+  <div class="row"><span class="see">Statistical software</span><span class="arrow">→</span><span class="pick">SPSS</span></div>
+  <div class="row"><span class="see">Inferential statistics</span><span class="arrow">→</span><span class="pick">Differences between groups</span></div>
+  <div class="row"><span class="see">Look at numbers for patterns &amp; trends</span><span class="arrow">→</span><span class="pick">Analyzing &amp; interpreting</span></div>
+  <div class="row"><span class="see">"1" = Yes, "2" = No</span><span class="arrow">→</span><span class="pick">Assigning numeric codes</span></div>
+  <div class="row"><span class="see">Paper answers → spreadsheet</span><span class="arrow">→</span><span class="pick">Inputting data</span></div>
+  <div class="row"><span class="see">Sample too small, at end of study</span><span class="arrow">→</span><span class="pick">Limitations</span></div>
+
+  <h2>8 · Reporting & evaluating</h2>
+  <div class="row"><span class="see">Type of research report</span><span class="arrow">→</span><span class="pick">Journal article</span></div>
+  <div class="row"><span class="see">Clarity &amp; brevity</span><span class="arrow">→</span><span class="pick">Policy makers</span></div>
+  <div class="row"><span class="see">Research proposal</span><span class="arrow">→</span><span class="pick">Plan for future research</span></div>
+  <div class="row"><span class="see">Journal review process</span><span class="arrow">→</span><span class="pick">Reviewers + editor decision</span></div>
+  <div class="row"><span class="see">Policy maker report</span><span class="arrow">→</span><span class="pick">Clear &amp; simple results</span></div>
+  <div class="row"><span class="see">After Methods</span><span class="arrow">→</span><span class="pick">Results</span></div>
+  <div class="row"><span class="see">Front matter</span><span class="arrow">→</span><span class="pick">Abstract</span></div>
+  <div class="row"><span class="see">Qualitative structure approach</span><span class="arrow">→</span><span class="pick">Thematic</span></div>
+  <div class="row"><span class="see">Ethical writing</span><span class="arrow">→</span><span class="pick">Report honestly</span></div>
+  <div class="row"><span class="see">Correct order</span><span class="arrow">→</span><span class="pick">Intro → Methods → Results</span></div>
+  <div class="row"><span class="see">Conference proposal</span><span class="arrow">→</span><span class="pick">Brief plan to present</span></div>
+  <div class="row"><span class="see">Relevance &amp; practical application</span><span class="arrow">→</span><span class="pick">Practicing educators</span></div>
+  <div class="row"><span class="see">Qualitative findings section</span><span class="arrow">→</span><span class="pick">Description &amp; interpretation</span></div>
+  <div class="row"><span class="see">In full thesis, NOT in proposal</span><span class="arrow">→</span><span class="pick">Results</span></div>
+
+  <h2>Written questions (lists)</h2>
+  <div class="box"><div class="t">6 steps of research</div><ol><li>Identify problem</li><li>Review literature</li><li>Specify purpose</li><li>Collect data</li><li>Analyze data</li><li>Report & evaluate</li></ol><div class="trick">Trick: Problem → Read → Purpose → Collect → Analyze → Report</div></div>
+  <div class="box"><div class="t">4 traits of quantitative</div><ol><li>Large number of people</li><li>Math & statistics</li><li>Tests hypotheses</li><li>Surveys with set answers</li></ol></div>
+  <div class="box"><div class="t">6 differences Quan vs Qual</div><ol><li>Problem: trends ↔ deep understanding</li><li>Literature: major ↔ minor role</li><li>Questions: narrow ↔ open</li><li>Data: numbers, many ↔ words, few</li><li>Analysis: statistics ↔ themes</li><li>Report: fixed ↔ flexible</li></ol></div>
+  <div class="box"><div class="t">5 parts of "Statement of the Problem"</div><ol><li>Topic</li><li>Problem</li><li>Justification</li><li>Deficiencies</li><li>Audience</li></ol><div class="trick">Trick: T-P-J-D-A</div></div>
+  <div class="box"><div class="t">4 criteria for choosing a problem</div><ol><li>Relevant</li><li>Researchable (time & resources)</li><li>Adds to knowledge</li><li>Specific</li></ol></div>
+  <div class="box"><div class="t">6 steps of literature review</div><ol><li>Key terms</li><li>Locate</li><li>Evaluate & select</li><li>Abstract (notes)</li><li>Synthesize (organize)</li><li>Write</li></ol></div>
+  <div class="box"><div class="t">5 parts of quantitative purpose script</div><ol><li>Independent variable</li><li>Dependent variable</li><li>Control / mediating</li><li>Site</li><li>Participants</li></ol></div>
+  <div class="box"><div class="t">3 types of quantitative questions</div><ol><li>Descriptive</li><li>Relationship</li><li>Comparison</li></ol></div>
+
+  <h2>Written questions – Topics 5–8</h2>
+  <div class="box"><div class="t">Quan vs Qual questions</div><ol><li>Quan is closed: cause/effect ("Why?")</li><li>Quan uses theory to explain why</li><li>Quan assesses differences &amp; magnitude ("How much / how many times?")</li><li>Qual is open: descriptive ("What happened?")</li><li>Qual is interpretive ("What did it mean to people?")</li><li>Qual is process-oriented ("What happened over time?")</li></ol><div class="trick">Trick: Quan = Cause, Theory, Magnitude · Qual = What, Meaning, Time</div></div>
+  <div class="box"><div class="t">Steps of quantitative data collection</div><ol><li>Determine participants</li><li>Obtain permissions</li><li>Consider types of information</li><li>Locate &amp; select instruments</li><li>Administer data collection</li></ol><div class="trick">Trick: Who → Permission → What → Tool → Do it</div></div>
+  <div class="box"><div class="t">Probability sampling</div><ol><li>Simple random</li><li>Systematic</li><li>Stratified</li><li>Multistage cluster</li></ol></div>
+  <div class="box"><div class="t">Non-probability sampling</div><ol><li>Convenience</li><li>Snowball</li></ol></div>
+  <div class="box"><div class="t">10 items of informed consent</div><ol><li>Title</li><li>Voluntary participation</li><li>Right to withdraw</li><li>Purpose</li><li>Procedures</li><li>Right to ask questions, get results, anonymity</li><li>Risks (or state none known)</li><li>Benefits</li><li>Participant signature</li><li>Investigator information</li></ol></div>
+  <div class="box"><div class="t">4 steps of analysis</div><ol><li>Prepare (organize, code, clean)</li><li>Analyze (statistics)</li><li>Report (tables, figures)</li><li>Interpret (meaning, implications)</li></ol></div>
+  <div class="box"><div class="t">Preparing data</div><ol><li>Score data</li><li>Create codebook</li><li>Determine types of scores</li><li>Select statistical program</li><li>Input data</li><li>Clean data (errors, missing values)</li></ol><div class="trick">Question asks for 3 – pick any 3</div></div>
+  <div class="box"><div class="t">3 types of scores</div><ol><li>Single-item: one score per question</li><li>Summed: add items measuring the same variable</li><li>Difference: change between two measures (pre/post)</li></ol></div>
+  <div class="box"><div class="t">Descriptive vs inferential</div><ol><li>Descriptive: summarizes data (mean, median, mode, range, SD)</li><li>Inferential: uses a sample to conclude about the population (differences, relationships)</li></ol></div>
+  <div class="box"><div class="t">Reporting quantitative results</div><ol><li>Tables with clear titles and headings</li><li>Figures (charts, graphs) showing relationships</li><li>Include key statistics and significance levels</li><li>Clear, organized, easy to understand</li></ol></div>
+  <div class="box"><div class="t">Interpreting results</div><ol><li>Summarize major results</li><li>Explain why (theory, past research)</li><li>Identify limitations</li><li>Suggest future research</li></ol></div>
+  <div class="box"><div class="t">3 types of research reports</div><ol><li>Journal articles</li><li>Conference papers</li><li>Dissertations / theses</li></ol></div>
+  <div class="box"><div class="t">3 audiences</div><ol><li>Journal reviewers</li><li>Policy makers</li><li>Practicing educators</li></ol></div>
+  <div class="box"><div class="t">3 parts of a quantitative report</div><ol><li>Introduction</li><li>Methods</li><li>Results</li></ol></div>
+  <div class="box"><div class="t">3 traits of ethical writing</div><ol><li>Honest reporting</li><li>No plagiarism</li><li>Objectivity &amp; accuracy</li></ol></div>
+
+  <h2>Essay – fill in the blanks</h2>
+  <div class="box">
+    <div class="t">Purpose</div>The purpose of this study is to examine the relationship between <b>[X]</b> and <b>[Y]</b> in <b>[people]</b> at <b>[place]</b>.
+    <div class="t" style="margin-top:10px">Relationship question</div>How does <b>[X]</b> relate to <b>[Y]</b> in <b>[people]</b>?
+    <div class="t" style="margin-top:10px">Descriptive question</div>How frequently do <b>[people]</b> do <b>[X]</b>?
+    <div class="t" style="margin-top:10px">Null</div>There will be <b>no significant difference</b> in <b>[Y]</b> between those who get <b>[X]</b> and those who don't.
+    <div class="t" style="margin-top:10px">Directional</div>Those who get <b>[X]</b> will have <b>higher</b> <b>[Y]</b> than those who don't.
+    <div class="t" style="margin-top:10px">Non-directional</div>There will be <b>a difference</b> in <b>[Y]</b> between those who get <b>[X]</b> and those who don't.
+  </div>
+
+  </div>
+  <div class="empty" id="empty">No match. Try a shorter word.</div>
+</div>
+<script>
+const q=document.getElementById('q'),items=[...document.querySelectorAll('#list .row, #list .box')],heads=[...document.querySelectorAll('#list h2')],empty=document.getElementById('empty');
+q.addEventListener('input',()=>{
+  const v=q.value.trim().toLowerCase();let n=0;
+  items.forEach(el=>{const hit=!v||el.textContent.toLowerCase().includes(v);el.classList.toggle('hidden',!hit);if(hit)n++;});
+  heads.forEach(h=>h.classList.toggle('hidden',!!v));
+  empty.style.display=n?'none':'block';
+});
+</script>
+</body>
+</html>
